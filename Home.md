@@ -1,1 +1,2 @@
-Welcome to the CoachBunny wiki!
+
+[Schema](https://github.com/jamesjiang13/CoachBunny/wiki/Database-Schema)
