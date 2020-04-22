@@ -1,0 +1,95 @@
+```javascript
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: "nosdoom",
+        imageUrl: "http://psce.pw/RNTJV",
+        zipCode: 94501,
+        isCoach: true,
+        coachingRate: 80,
+        isVerified: true,
+        userDescription: "Heisman winner, NFL champion, future-HOF",
+        sportsCoach: [1]        
+      },
+      2: {
+        id: 2,
+        username: "LikeMike23",
+        imageUrl: "https://fadeawayworld.net/wp-content/uploads/2020/04/mj-yaco.jpg",
+        zipCode: 28105,
+        isCoach: true,
+        coachingRate: 150,
+        isVerified: false,
+        userDescription: "GOAT",
+        sportsPlayer: [2, 6] 
+      },
+      3: {
+        id: 3,
+        username: "avg_joe",
+        imageUrl: "http://essexpaddle.com/wp-content/uploads/2018/10/AverageJoe.jpg",
+        zipCode: 62901,
+        isCoach: false,
+        coachingRate: null,
+        isVerified: false,
+        userDescription: "Just trying to be active",
+        sportsPlayer: [1, 2, 3, 4, 5, 6] 
+      }
+    },
+    sports: {
+      1: {
+        id: 1,
+        sport: "football"
+      },
+      2: {
+        id: 2,
+        sport: "basketball"
+      },
+      6: {
+        id: 6,
+        sport: "baseball"
+      },
+    },
+    coachingSessions: {
+      1: {
+        sportId: 1,
+        coachId: 2,
+        playerId: 3
+      },
+      2: {
+        sportId: 2,
+        coachId: 2,
+        playerId: 3
+      },
+      3: {
+        sportId: 2,
+        coachId: 1,
+        playerId: 5
+      },
+    reviews: {
+      1: {
+        body: "Great coach, worked with me on perfecting my ft line dunks",
+        rating: 5,
+        authorId: 3,
+        sportId: 2
+        coachId: 2
+      },
+      2: {
+        body: "Practiced picks all day, too much running",
+        rating: 4,
+        authorId: 3,
+        sportId: 1
+        coachId: 1
+      }
+    },
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    description: ["Sessions much have a description"],
+    time: ["Please choose a time"]
+  },
+  session: { currentUserId: 3 }
+}
