@@ -8,8 +8,8 @@
 | `session_token`   | string | not null, indexed, unique |
 | `email_address`   | string |   not null, indexed, unique |
 | `zip_code`   | integer |   not null |
-| `coach_id`   | integer | indexed, unique |
-| `is_verified`   | bool    | indexed |
+| `is_coach`   | boolean |  |
+| `is_verified`   | boolean    | indexed |
 | `user_description`   | text | |
 | `created_at`   | datetime | not null |
 | `updated_at`   | datetime | not null |
