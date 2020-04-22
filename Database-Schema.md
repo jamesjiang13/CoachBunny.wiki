@@ -18,6 +18,7 @@
 | `image_url`       | string     |                           |
 | `zip_code`        | integer    | not null                  |
 | `is_coach`        | boolean    |                           |
+| `coaching_rate`   | integer    |                           |
 | `is_verified`     | boolean    |                           |
 | `user_description`| text       |                           |
 | `created_at`      | datetime   | not null                  |
