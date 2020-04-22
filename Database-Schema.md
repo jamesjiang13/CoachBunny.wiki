@@ -1,12 +1,3 @@
-## MVP Goals:
-* Choose a sport <br>
-* Provide sport details <br>
-* Select price & confirm <br>
-* Get assigned a Coach <br>
-* _Bonus: Become a Coach_ <br>
-* _Bonus: Fake Payment & Billing_ <br>
-
-
 ## Users
 | column name       | data type  | details                   |
 | ----------------- |:----------:| --------------------------|
