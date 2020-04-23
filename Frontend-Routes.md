@@ -1,5 +1,15 @@
-lorum ipsum 
+* Root
+  * App
+    * NavBar
+      * (main components goes here)
+    * Footer 
 
-Vanessa, if you're reading this, I'm soooooo sorry.
+The following routes, defined in App, will render components between NavBar and Footer.
+* /
+  * Splash
 
-FE Routes just make no sense to me.
+* /login
+  * SessionForm
+
+* /signup
+  * SessionForm
