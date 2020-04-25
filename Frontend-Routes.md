@@ -1,15 +1,19 @@
-* Root
-  * App
-    * NavBar
+* `Root`
+  * `App`
+    * `NavBar`
       * (main components goes here)
-    * Footer 
+    * `Footer` 
 
 The following routes, defined in App, will render components between NavBar and Footer.
-* /
-  * Splash
+* `/`
+  * `Splash`
 
-* /login
-  * SessionForm
+* `/login`
+  * `SessionForm`
 
-* /signup
-  * SessionForm
+* `/signup`
+  * `SessionForm`
+
+* /account
+  * 
+
