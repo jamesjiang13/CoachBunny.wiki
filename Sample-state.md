@@ -11,7 +11,8 @@
         coachingRate: 80,
         isVerified: true,
         userDescription: "Heisman winner, NFL champion, future-HOF",
-        sportsCoach: [1]        
+        coachingSports: [1],
+        interestedSports: []        
       },
       2: {
         id: 2,
@@ -22,7 +23,8 @@
         coachingRate: 150,
         isVerified: false,
         userDescription: "GOAT",
-        sportsPlayer: [2, 6] 
+        coachingSports: [2, 6],
+        interestedSports: [5]  
       },
       3: {
         id: 3,
@@ -33,7 +35,8 @@
         coachingRate: null,
         isVerified: false,
         userDescription: "Just trying to be active",
-        sportsPlayer: [1, 2, 3, 4, 5, 6] 
+        coachingSports: [],
+        interestedSports: [1, 2, 3, 4, 6] 
       }
     },
     sports: {
@@ -45,10 +48,22 @@
         id: 2,
         sport: "basketball"
       },
+      3: {
+        id: 3,
+        sport: "soccer"
+      },
+      4: {
+        id: 4,
+        sport: "tennis"
+      },
+      5: {
+        id: 5,
+        sport: "golf"
+      },
       6: {
         id: 6,
         sport: "baseball"
-      },
+      }
     },
     coachingSessions: {
       1: {
@@ -66,19 +81,20 @@
         coachId: 1,
         playerId: 5
       },
+    },
     reviews: {
       1: {
         body: "Great coach, worked with me on perfecting my ft line dunks",
         rating: 5,
         authorId: 3,
-        sportId: 2
+        sportId: 2,
         coachId: 2
       },
       2: {
         body: "Practiced picks all day, too much running",
         rating: 4,
         authorId: 3,
-        sportId: 1
+        sportId: 1,
         coachId: 1
       }
     },
@@ -93,3 +109,7 @@
   },
   session: { currentUserId: 3 }
 }
+
+
+
+
