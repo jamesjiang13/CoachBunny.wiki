@@ -9,7 +9,7 @@ Session:
 
 
 Coaches:
-* `GET /api/users/:coachId` - returns a coaches data
+* `GET /api/users/:coach_id` - returns a coaches data
 
 
 CoachingSession
@@ -19,5 +19,5 @@ CoachingSession
 
 
 Reviews
-* `POST /api/:coachId/:sportId/:reviewId` 
-* `GET /api/:coachId/:sportId/:reviewId` 
+* `POST /api/:coach_id/:sport_id/:review_id` - to create a new review 
+* `GET /api/:coach_id/:sport_id/:review_id` - to view previous reviews
