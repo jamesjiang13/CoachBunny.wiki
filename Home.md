@@ -1,6 +1,6 @@
-Welcome to CoachBunny! 
+# Welcome to CoachBunny! #
 <p>
-Link to live webpage: will be available soon!
+## Link to live webpage: will be available soon! ##
 
 
 * [MVP List](https://github.com/jamesjiang13/CoachBunny/wiki/MVP-List)<br>
