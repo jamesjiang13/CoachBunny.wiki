@@ -14,8 +14,9 @@ CoachBunny is a clone of the popular site TaskRabbit, but with a focus on connec
   * page displays available coaches 
 ### 4. Provide sport details (1 day) <br>
   * users can add additional details of what they would like to work on
+  * users can filter and/or sort available coaches based on criteria
 ### 5. Select a Coach (3 days) <br>
-  * users can filter coaches based on selected criteria
+  * users can schedule preferred date/time with coach
   * users can view coach details before making selection
 ### 6. Select price & confirm (2 days) <br>
   * users can select a coach
