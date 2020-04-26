@@ -1,3 +1,5 @@
+CoachBunny is a clone of the popular site TaskRabbit, but with a focus on connecting users to experienced coaches across a variety of sports. Users will be able to view available coaches, request training sessions, and leave reviews for those coaches.
+
 ### 1. Hosting on Heroku <br>
 ### 2. Visitors can sign up or use included demo login (2 days) <br>
   * users can sign up, log in, log out
