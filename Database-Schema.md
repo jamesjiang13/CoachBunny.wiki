@@ -1,4 +1,4 @@
-## Users
+## `users`
 | column name       | data type  | details                   |
 | ----------------- |:----------:| --------------------------|
 | `id`              | integer    | not null, primary key     |
@@ -21,7 +21,7 @@
 * index on `coach_id`, unique: true
 
 
-## Sports
+## `sports`
 | column name   | data type  | details               |
 | ------------- |:----------:| ----------------------|
 | `id`          | integer    | not null, primary key |
@@ -29,7 +29,7 @@
 | `created_at`  | datetime   | not null              |
 | `updated_at`  | datetime   | not null              |
 
-## Coaches 
+## `coaches` 
 | column name   | data type | details                        |
 | ------------- |:---------:| -------------------------------|
 | `id`          | integer   | not null, primary key          |
@@ -43,7 +43,7 @@
 * index on `sport_id` 
 * `sport_id` references `sports`
 
-## Players 
+## `players` 
 | column name   | data type | details                        |
 | ------------- |:---------:| -------------------------------|
 | `id`          | integer   | not null, primary key          |
@@ -57,7 +57,7 @@
 * index on `sport_id` 
 * `sport_id` references `sports`
 
-## Reviews
+## `reviews`
 | column name   | data type  | details               |
 | --------------|:----------:| ----------------------|
 | `id`          | integer    | not null, primary key |
@@ -77,7 +77,7 @@
 * `sport_id` references `sports`
 
 
-## Coaching Sessions
+## `coaching sessions`
 | column name   | data type | details               |
 | ------------- |:---------:| ----------------------|
 | `id`          | integer   | not null, primary key |
