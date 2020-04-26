@@ -1,5 +1,4 @@
 Welcome to CoachBunny! 
-CoachBunny is a clone of the popular site TaskRabbit, but with a focus on connecting users to experienced coaches across a variety of sports. Users will be able to view available coaches, request training sessions, and leave reviews for those coaches.
 <p>
 Link to live webpage: will be available soon!
 
