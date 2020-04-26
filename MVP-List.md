@@ -21,5 +21,5 @@ CoachBunny is a clone of the popular site TaskRabbit, but with a focus on connec
   * users can select a coach
   * users are provided a confirmation page before booking
 ### 7. Create a production ReadMe (0.5 days) <br>
-_Bonus: Become a Coach_ <br>
-_Bonus: Fake Payment & Billing_ <br>
+### _Bonus: Become a Coach_ <br>
+### _Bonus: Mock-up Payment & Billing_ <br>
