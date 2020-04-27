@@ -5,15 +5,38 @@
     * `Footer` 
 
 The following routes, defined in App, will render components between NavBar and Footer.
+
 * `/`
   * `Splash`
 
 * `/login`
-  * `SessionForm`
+  * `LoginForm`
 
 * `/signup`
-  * `SessionForm`
+  * `SignupForm`
 
-* /account
-  * 
+* `/:user_id/account`
+ *  `/trainingSessions`
+    *  `/details`
+    *  `NewCoachingSessionForm`
 
+* `/trainingSessions`
+   *  `/new`
+      *  `NewCoachingSessionForm`
+   *  `/:sportId`
+      *  `/details`
+   *  `/reviews`
+      *  `/details`
+
+* `/sport_id`
+   *  `/sportIndex`
+
+* `/coaches/:coachId` 
+   *  `coachShow`
+   *  `/:sportId`
+      *  `ReviewShow`
+   *  `/reviews`
+      *  `/details`
+
+* `/booking` 
+   *  `SessionConfirmationForm`
