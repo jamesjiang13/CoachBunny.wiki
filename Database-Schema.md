@@ -9,27 +9,23 @@
 | `email_address`   | string     | not null, unique          |
 | `image_url`       | string     |                           |
 | `zip_code`        | integer    | not null                  |
-| `user_description`| text       |                           |
 | `created_at`      | datetime   | not null                  |
 | `updated_at`      | datetime   | not null                  |
 
-* index on `username`, unique: true
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 
 ## `coaches`
-| column name       | data type  | details                   |
-| ----------------- |:----------:| --------------------------|
-| `id`              | integer    | not null, primary key     |
-| `first_name`      | string     | not null                  |
-| `last_name`       | string     | not null                  |
-| `image_url`       | string     | not null                  |
-| `zip_code`        | integer    | not null                  |
-| `coaching_rate`   | integer    | not null                  |
-| `is_verified`     | boolean    |                           |
-| `user_description`| text       | not null                  |
-| `created_at`      | datetime   | not null                  |
-| `updated_at`      | datetime   | not null                  |
+| column name        | data type  | details                   |
+| ------------------ |:----------:| --------------------------|
+| `id`               | integer    | not null, primary key     |
+| `first_name`       | string     | not null                  |
+| `last_name`        | string     | not null                  |
+| `image_url`        | string     | not null                  |
+| `zip_code`         | integer    | not null                  |
+| `coach_description`| text       | not null                  |
+| `created_at`       | datetime   | not null                  |
+| `updated_at`       | datetime   | not null                  |
 
 
 ## `sports`
@@ -42,18 +38,26 @@
 
 
 ## `available_coaches` 
-| column name   | data type | details                        |
-| ------------- |:---------:| -------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `coach_id`    | integer   | not null, indexed, foreign key |
-| `sport_id`    | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
+| column name    | data type | details                        |
+| -------------- |:---------:| -------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `coach_id`     | integer   | not null, indexed, foreign key |
+| `sport_id`     | integer   | not null, indexed, foreign key |
+| `duration`     | integer   | not null, indexed              |
+| `frequency`    | integer   | not null, indexed              |
+| `coaching_rate`| integer   | not null                       |
+| `coach_type`   | string    | indexed                        |
+| `equipment`    | string    | not null                       |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
 
 * index on `coach_id`
 * `coach_id` references `coaches`
 * index on `sport_id` 
 * `sport_id` references `sports`
+* index on `duration`
+* index on `frequency`
+* index on `coach_type`
 
 
 ## `interested_sports` 
@@ -77,14 +81,14 @@
 | `id`          | integer    | not null, primary key |
 | `body`        | text       | not null              |
 | `rating`      | integer    | not null              |
-| `author_id`   | integer    | not null, indexed     |
+| `user_id`   | integer    | not null, indexed     |
 | `sport_id`    | integer    | not null, indexed     |
 | `coach_id`    | integer    | not null, indexed     |
 | `created_at`  | datetime   | not null              |
 | `updated_at`  | datetime   | not null              |
 
-* index on `author_id` 
-* `author_id` references `users`
+* index on `user_id` 
+* `user_id` references `users`
 * index on `coach_id`
 * `coach_id` references `coaches`
 * index on `sport_id`
