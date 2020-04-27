@@ -2,38 +2,35 @@
 
 {
   entities: {
-    users: {
+    coaches: {
       1: {
         id: 1,
         username: "nosdoom",
         imageUrl: "http://psce.pw/RNTJV",
         zipCode: 94501,
-        coachingRate: 80,
-        isVerified: true,
-        userDescription: "Heisman winner, NFL champion, future-HOF",
-        coachingSports: [1],
-        interestedSports: []        
+        coachRate: 80,
+        coachType: "value",
+        coachDescription: "Heisman winner, NFL champion, future-HOF",
+        coachingSports: [1]        
       },
       2: {
         id: 2,
         username: "LikeMike23",
         imageUrl: "https://fadeawayworld.net/wp-content/uploads/2020/04/mj-yaco.jpg",
         zipCode: 28105,
-        coachingRate: 150,
-        isVerified: false,
-        userDescription: "GOAT",
-        coachingSports: [2, 6],
-        interestedSports: [5]  
-      },
-      3: {
-        id: 3,
-        username: "avg_joe",
+        coachRate: 150,
+        coachType: "elite",
+        coachDescription: "GOAT",
+        coachingSports: [2, 6]
+     	},
+     },
+    users:
+      1: {
+        id: 1,
+        firstName: "Average",
+        lastName: "Joe",
         imageUrl: "http://essexpaddle.com/wp-content/uploads/2018/10/AverageJoe.jpg",
         zipCode: 62901,
-        coachingRate: null,
-        isVerified: false,
-        userDescription: "Just trying to be active",
-        coachingSports: [],
         interestedSports: [1, 2, 3, 4, 6] 
       }
     },
@@ -67,17 +64,17 @@
       1: {
         sportId: 1,
         coachId: 2,
-        playerId: 3
+        userId: 3
       },
       2: {
         sportId: 2,
         coachId: 2,
-        playerId: 3
+        userId: 3
       },
       3: {
         sportId: 2,
         coachId: 1,
-        playerId: 5
+        userId: 5
       },
     },
     coachSearch: {
@@ -93,16 +90,18 @@
     }
     reviews: {
       1: {
+      	id: 1,
         body: "Great coach, worked with me on perfecting my ft line dunks",
         rating: 5,
-        authorId: 3,
+        userId: 3,
         sportId: 2,
         coachId: 2
       },
       2: {
+        id: 2,
         body: "Practiced picks all day, too much running",
         rating: 4,
-        authorId: 3,
+        userId: 3,
         sportId: 1,
         coachId: 1
       }
@@ -114,15 +113,8 @@
   errors: {
     login: ["Incorrect username/password combination"],
     description: ["Sessions much have a description"],
-    time: ["Please choose a time"]
+    time: ["Please choose a time"],
+    equipment: ["Please choose an equipment check"]
   },
   session: { currentUserId: 3 }
 }
-
-
-
-
-
-
-
-
