@@ -1,5 +1,4 @@
 ```javascript
-
 {
   entities: {
     coaches: {
@@ -32,7 +31,6 @@
         imageUrl: "http://essexpaddle.com/wp-content/uploads/2018/10/AverageJoe.jpg",
         zipCode: 62901,
         interestedSports: [1, 2, 3, 4, 6] 
-      }
     },
     sports: {
       1: {
@@ -87,7 +85,7 @@
     		trainingTime: "Afternoon",
     		coachType: "Elite"
     	}
-    }
+    },
     reviews: {
       1: {
       	id: 1,
