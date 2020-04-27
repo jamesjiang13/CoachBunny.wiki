@@ -1,4 +1,5 @@
 ```javascript
+
 {
   entities: {
     users: {
@@ -7,7 +8,6 @@
         username: "nosdoom",
         imageUrl: "http://psce.pw/RNTJV",
         zipCode: 94501,
-        isCoach: true,
         coachingRate: 80,
         isVerified: true,
         userDescription: "Heisman winner, NFL champion, future-HOF",
@@ -19,7 +19,6 @@
         username: "LikeMike23",
         imageUrl: "https://fadeawayworld.net/wp-content/uploads/2020/04/mj-yaco.jpg",
         zipCode: 28105,
-        isCoach: true,
         coachingRate: 150,
         isVerified: false,
         userDescription: "GOAT",
@@ -31,7 +30,6 @@
         username: "avg_joe",
         imageUrl: "http://essexpaddle.com/wp-content/uploads/2018/10/AverageJoe.jpg",
         zipCode: 62901,
-        isCoach: false,
         coachingRate: null,
         isVerified: false,
         userDescription: "Just trying to be active",
@@ -82,6 +80,17 @@
         playerId: 5
       },
     },
+    coachSearch: {
+    	searchSpec: {
+    		sportId: 1,
+    		duration: 1,
+    		frequency: 3,
+    		equipment: "not needed",
+    		trainingDate: "today",
+    		trainingTime: "Afternoon",
+    		coachType: "Elite"
+    	}
+    }
     reviews: {
       1: {
         body: "Great coach, worked with me on perfecting my ft line dunks",
@@ -109,6 +118,10 @@
   },
   session: { currentUserId: 3 }
 }
+
+
+
+
 
 
 
