@@ -15,7 +15,7 @@ The following routes, defined in App, will render components between NavBar and 
 * `/signup`
   * `SignupForm`
 
-* `/:user_id/account`
+* `/:userId/account`
  *  `/trainingSessions`
     *  `/details`
     *  `NewCoachingSessionForm`
@@ -28,7 +28,7 @@ The following routes, defined in App, will render components between NavBar and 
    *  `/reviews`
       *  `/details`
 
-* `/sport_id`
+* `/:sportId`
    *  `/sportIndex`
 
 * `/coaches/:coachId` 
