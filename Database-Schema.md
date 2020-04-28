@@ -9,6 +9,7 @@
 | `email_address`   | string     | not null, unique          |
 | `image_url`       | string     |                           |
 | `zip_code`        | integer    | not null                  |
+| `phone_number`    | string     |                           |
 | `created_at`      | datetime   | not null                  |
 | `updated_at`      | datetime   | not null                  |
 
