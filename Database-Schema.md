@@ -61,21 +61,6 @@
 * index on `coach_type`
 
 
-## `interested_sports` 
-| column name   | data type | details                        |
-| ------------- |:---------:| -------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `user_id`     | integer   | not null, indexed, foreign key |
-| `sport_id`    | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
-
-* index on `user_id`
-* `user_id` references `users`
-* index on `sport_id` 
-* `sport_id` references `sports`
-
-
 ## `reviews`
 | column name   | data type  | details               |
 | --------------|:----------:| ----------------------|
@@ -112,3 +97,19 @@
 * `coach_id` references `coaches`
 * index on `user_id` 
 * `user_id` references `users`
+
+
+## `interested_sports` (extra) 
+| column name   | data type | details                        |
+| ------------- |:---------:| -------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `sport_id`    | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+
+* index on `user_id`
+* `user_id` references `users`
+* index on `sport_id` 
+* `sport_id` references `sports`
+
