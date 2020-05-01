@@ -9,7 +9,7 @@
 | `email_address`   | string     | not null, unique          |
 | `image_url`       | string     |                           |
 | `zip_code`        | string     | not null                  |
-| `phone_number`    | string     |                           |
+| `phone_number`    | string     | unique                    |
 | `created_at`      | datetime   | not null                  |
 | `updated_at`      | datetime   | not null                  |
 
@@ -22,7 +22,7 @@
 | `id`               | integer    | not null, primary key     |
 | `first_name`       | string     | not null                  |
 | `last_name`        | string     | not null                  |
-| `image_url`        | string     | not null                  |
+| `image_url`        | string     |                           |
 | `zip_code`         | string     | not null                  |
 | `coach_description`| text       | not null                  |
 | `created_at`       | datetime   | not null                  |
@@ -38,7 +38,7 @@
 | `updated_at`  | datetime   | not null              |
 
 
-## `available_coaches` 
+## `session_details` 
 | column name    | data type | details                        |
 | -------------- |:---------:| -------------------------------|
 | `id`           | integer   | not null, primary key          |
@@ -47,8 +47,8 @@
 | `duration`     | integer   | not null, indexed              |
 | `frequency`    | integer   | not null, indexed              |
 | `coaching_rate`| integer   | not null                       |
-| `coach_type`   | string    |                                |
-| `equipment`    | string    | not null                       |
+| `elite_coach`  | boolean   |                                |
+| `equipment`    | boolean   |                                |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
@@ -62,16 +62,17 @@
 
 
 ## `reviews`
-| column name   | data type  | details               |
-| --------------|:----------:| ----------------------|
-| `id`          | integer    | not null, primary key |
-| `body`        | text       | not null              |
-| `rating`      | integer    | not null              |
-| `user_id`   | integer    | not null, indexed     |
-| `sport_id`    | integer    | not null, indexed     |
-| `coach_id`    | integer    | not null, indexed     |
-| `created_at`  | datetime   | not null              |
-| `updated_at`  | datetime   | not null              |
+| column name              | data type  | details               |
+| ---------------__--------|:----------:| ----------------------|
+| `id`                     | integer    | not null, primary key |
+| `body`                   | text       | not null              |
+| `rating`                 | integer    | not null              |
+| `user_id`                | integer    | not null, indexed     |
+| `sport_id`               | integer    | not null, indexed     |
+| `coach_id`               | integer    | not null, indexed     |
+| `coaching_session_id`    | integer    | not null, indexed     |
+| `created_at`             | datetime   | not null              |
+| `updated_at`             | datetime   | not null              |
 
 * index on `user_id` 
 * `user_id` references `users`
@@ -79,9 +80,11 @@
 * `coach_id` references `coaches`
 * index on `sport_id`
 * `sport_id` references `sports`
+* index on `coaching_session_id`
+* `coaching_session_id` references `coaching_session`
 
 
-## `coaching sessions`
+## `coaching_sessions`
 | column name   | data type | details               |
 | ------------- |:---------:| ----------------------|
 | `id`          | integer   | not null, primary key |
