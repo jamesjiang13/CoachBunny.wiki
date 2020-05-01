@@ -24,13 +24,12 @@
      	},
      },
     users:
-      1: {
-        id: 1,
+      3: {
+        id: 3,
         firstName: "Average",
         lastName: "Joe",
         imageUrl: "http://essexpaddle.com/wp-content/uploads/2018/10/AverageJoe.jpg",
         zipCode: 62901,
-        interestedSports: [1, 2, 3, 4, 6] 
     },
     sports: {
       1: {
@@ -72,7 +71,7 @@
       3: {
         sportId: 2,
         coachId: 1,
-        userId: 5
+        userId: 3
       },
     },
     coachSearch: {
