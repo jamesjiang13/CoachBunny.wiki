@@ -23,7 +23,7 @@
 | `first_name`       | string     | not null                  |
 | `last_name`        | string     | not null                  |
 | `image_url`        | string     | not null                  |
-| `zip_code`         | integer    | not null                  |
+| `zip_code`         | string     | not null                  |
 | `coach_description`| text       | not null                  |
 | `created_at`       | datetime   | not null                  |
 | `updated_at`       | datetime   | not null                  |
@@ -33,7 +33,7 @@
 | column name   | data type  | details               |
 | ------------- |:----------:| ----------------------|
 | `id`          | integer    | not null, primary key |
-| `sport_name`  | string     | not null, indexed     |
+| `sport`       | string     | not null, indexed     |
 | `created_at`  | datetime   | not null              |
 | `updated_at`  | datetime   | not null              |
 
@@ -47,7 +47,7 @@
 | `duration`     | integer   | not null, indexed              |
 | `frequency`    | integer   | not null, indexed              |
 | `coaching_rate`| integer   | not null                       |
-| `coach_type`   | string    | indexed                        |
+| `coach_type`   | string    |                                |
 | `equipment`    | string    | not null                       |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
@@ -92,7 +92,7 @@
 | `updated_at`  | datetime  | not null              |
 
 * index on `sport_id`
-* `sport_id` references 'sports'
+* `sport_id` references `sports`
 * index on `coach_id`
 * `coach_id` references `coaches`
 * index on `user_id` 
