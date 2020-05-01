@@ -17,6 +17,7 @@ Coaches:
 * `GET /api/:coach_id` - returns coaches data
 
 CoachingSession:
+* `GET /api/coachingSession` - returns coaching session data
 * `POST /api/coachingSession` - to create a new coach session 
 * `DELETE /api/coachingSession` - to cancel a coaching session
 * `PATCH /api/coachingSession` - to edit a session time
