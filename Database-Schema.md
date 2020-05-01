@@ -63,7 +63,7 @@
 
 ## `reviews`
 | column name              | data type  | details               |
-| ---------------__--------|:----------:| ----------------------|
+| -------------------------|:----------:| ----------------------|
 | `id`                     | integer    | not null, primary key |
 | `body`                   | text       | not null              |
 | `rating`                 | integer    | not null              |
