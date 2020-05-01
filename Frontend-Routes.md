@@ -9,13 +9,16 @@ The following routes, defined in App, will render components between NavBar and 
 * `/`
   * `Splash`
 
+* `/`
+  * `entrypage`
+
 * `/login`
   * `LoginForm`
 
 * `/signup`
   * `SignupForm`
 
-* `/:userId/account`
+* `/account`
  *  `/trainingSessions`
     *  `/details`
     *  `NewCoachingSessionForm`
