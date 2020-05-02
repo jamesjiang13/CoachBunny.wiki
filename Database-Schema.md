@@ -45,10 +45,9 @@
 | `coach_id`     | integer   | not null, indexed, foreign key |
 | `sport_id`     | integer   | not null, indexed, foreign key |
 | `duration`     | integer   | not null, indexed              |
-| `frequency`    | integer   | not null, indexed              |
-| `coaching_rate`| integer   | not null                       |
 | `elite_coach`  | boolean   |                                |
 | `equipment`    | boolean   |                                |
+| `coaching_rate`| integer   | not null                       |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
 
@@ -57,9 +56,30 @@
 * index on `sport_id` 
 * `sport_id` references `sports`
 * index on `duration`
-* index on `frequency`
-* index on `coach_type`
+* index on `elite_coach`
 
+
+
+## `coaching_sessions`
+| column name             | data type | details               |
+| ----------------------- |:---------:| ----------------------|
+| `id`                    | integer   | not null, primary key |
+| `sport_id`              | integer   | not null, indexed     |
+| `coach_id`              | integer   | not null, indexed     | 
+| `user_id`               | integer   | not null, indexed     |
+| `training_date`         | date      | not null, primary key |
+| `training_time`         | time      | not null, indexed     |
+| `training_duration`     | integer   | not null, indexed     | 
+| `training_description`  | integer   | not null, indexed     |
+| `created_at`            | datetime  | not null              |
+| `updated_at`            | datetime  | not null              |
+
+* index on `sport_id`
+* `sport_id` references `sports`
+* index on `coach_id`
+* `coach_id` references `coaches`
+* index on `user_id` 
+* `user_id` references `users`
 
 ## `reviews`
 | column name              | data type  | details               |
@@ -84,24 +104,6 @@
 * `coaching_session_id` references `coaching_session`
 
 
-## `coaching_sessions`
-| column name   | data type | details               |
-| ------------- |:---------:| ----------------------|
-| `id`          | integer   | not null, primary key |
-| `sport_id`    | integer   | not null, indexed     |
-| `coach_id`    | integer   | not null, indexed     | 
-| `user_id`     | integer   | not null, indexed     |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
-
-* index on `sport_id`
-* `sport_id` references `sports`
-* index on `coach_id`
-* `coach_id` references `coaches`
-* index on `user_id` 
-* `user_id` references `users`
-
-
 ## `interested_sports` (extra) 
 | column name   | data type | details                        |
 | ------------- |:---------:| -------------------------------|
@@ -115,4 +117,3 @@
 * `user_id` references `users`
 * index on `sport_id` 
 * `sport_id` references `sports`
-
