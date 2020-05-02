@@ -38,7 +38,7 @@
 | `updated_at`  | datetime   | not null              |
 
 
-## `session_details` 
+## `coach_details` 
 | column name    | data type | details                        |
 | -------------- |:---------:| -------------------------------|
 | `id`           | integer   | not null, primary key          |
