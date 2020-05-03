@@ -3,7 +3,6 @@
 
 ### API Endpoints
 Users:
-* `GET /api/users` - returns user data
 * `POST /api/users` - create a new user 
 
 Session:
@@ -14,13 +13,15 @@ Sport:
 * `GET /api/sports` - returns list of sports
 
 Coaches:
-* `GET /api/:coach_id` - returns coaches data
+* `GET /api/coaches` - returns all coach info of coaches of a particular sport
+* `GET /api/coaches/:id` - returns  all coach info of a specific coach
 
 CoachingSession:
-* `GET /api/coachingSession` - returns coaching session data
-* `POST /api/coachingSession` - to create a new coach session 
-* `DELETE /api/coachingSession` - to cancel a coaching session
-* `PATCH /api/coachingSession` - to edit a session time
+* `GET /api/coaching_sessions` - returns all coaching sessions that a user has booked
+* `GET /api/coaching_sessions/:id` - returns details for a specific coaching session, ie time/price/notes
+* `POST /api/coaching_sessions` - to create a new coaching session  
+* `DELETE /api/coaching_sessions/:id` - to cancel a coaching session
+* `PATCH /api/coaching_sessions/:id` - to edit a session details, ie time
 
 Reviews:
 * `POST /api/:coach_id/:sport_id/:review_id` - to create a new review 
