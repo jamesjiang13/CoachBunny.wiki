@@ -1,117 +1,116 @@
 ```javascript
-{
-  entities: {
-    coaches: {
-      1: {
-        id: 1,
-        username: "nosdoom",
-        imageUrl: "http://psce.pw/RNTJV",
-        zipCode: 94501,
-        coachRate: 80,
-        coachType: "value",
-        coachDescription: "Heisman winner, NFL champion, future-HOF",
-        coachingSports: [1]        
-      },
-      2: {
-        id: 2,
-        username: "LikeMike23",
-        imageUrl: "https://fadeawayworld.net/wp-content/uploads/2020/04/mj-yaco.jpg",
-        zipCode: 28105,
-        coachRate: 150,
-        coachType: "elite",
-        coachDescription: "GOAT",
-        coachingSports: [2, 6]
-     	},
-     },
-    users:
-      3: {
-        id: 3,
-        firstName: "Average",
-        lastName: "Joe",
-        imageUrl: "http://essexpaddle.com/wp-content/uploads/2018/10/AverageJoe.jpg",
-        zipCode: 62901,
-    },
-    sports: {
-      1: {
-        id: 1,
+Object {
+  coachingSessions: {
+    1: {
+      coach: {
+        firstName: "Pat"
+        lastName: "Barrett"
         sport: "football"
       },
-      2: {
-        id: 2,
+      coachId: 10
+      id: 1
+      sportId: 1
+      trainingDate: "2020-07-05T10:00:00.000Z",
+      trainingDescription: "Just need some simple help cleaning up my route running"
+      trainingDuration: 60
+      trainingRate: 25
+      userId: 1
+    }
+    3: {
+      coach: {
+        firstName: "Connie"
+        lastName: "Gardner"
         sport: "basketball"
-      },
-      3: {
-        id: 3,
+      }
+      coachId: 4
+      id: 3
+      sportId: 2
+      trainingDate: "2020-07-29T12:00:00.000Z"
+      trainingDescription: "I want to work on my ball handles"
+      trainingDuration: 30
+      trainingRate: 20
+      userId: 1
+    }
+    10: {
+      coach: {
+        firstName: "Mia"
+        lastName: "Hamm"
         sport: "soccer"
+      }
+      coachId: 19
+      id: 10
+      sportId: 3
+      trainingDate: "2020-05-23T11:00:00.000Z"
+      trainingDescription: "'need to work on this'"
+      trainingDuration: 90
+      trainingRate: 250
+      userId: 1
+    }
+  }
+  entities: {
+    user: {
+      1: {
+        emailAddress: "demo@demo.com"
+        firstName: "Demo"
+        id: 1
+        imageUrl: null
+        lastName: "User"
+        zipCode: "95070"
+      }
+    }
+  }
+  errors: {
+    session: []
+  }
+  search: {
+    searchParams: {}
+    searchResults: {
+    searchResults:
+      1: {
+        coach: {
+          firstName: "Steve"
+          lastName: "Nash"
+        }
+        coachId: 1
+        coachingRate: 120
+        duration: 30
+        eliteCoach: true
+        equipment: true
+        id: 1
+        sportId: 2
       },
       4: {
-        id: 4,
-        sport: "tennis"
-      },
-      5: {
-        id: 5,
-        sport: "golf"
-      },
-      6: {
-        id: 6,
-        sport: "baseball"
+        coach: {
+          firstName: "Connie"
+          lastName: "Gardner"
+        }
+        coachId: 4
+        coachingRate: 20
+        duration: 30
+        eliteCoach: false
+        equipment: true
+        id: 4
+        sportId: 2
       }
-    },
-    coachingSessions: {
-      1: {
-        sportId: 1,
-        coachId: 2,
-        userId: 3
-      },
-      2: {
-        sportId: 2,
-        coachId: 2,
-        userId: 3
-      },
-      3: {
-        sportId: 2,
-        coachId: 1,
-        userId: 3
-      },
-    },
-    coachSearch: {
-    	searchSpec: {
-    		sportId: 1,
-    		duration: 1,
-    		frequency: 3,
-    		equipment: "not needed",
-    		trainingDate: "today",
-    		trainingTime: "Afternoon",
-    		coachType: "Elite"
-    	}
-    },
-    reviews: {
-      1: {
-      	id: 1,
-        body: "Great coach, worked with me on perfecting my ft line dunks",
-        rating: 5,
-        userId: 3,
-        sportId: 2,
-        coachId: 2
-      },
-      2: {
-        id: 2,
-        body: "Practiced picks all day, too much running",
-        rating: 4,
-        userId: 3,
-        sportId: 1,
-        coachId: 1
+      13: {
+        coach: {
+          firstName: "Ed"
+          lastName: "Waters"
+        }
+        coachId: 13
+        coachingRate: 40
+        duration: 45
+        eliteCoach: false
+        equipment: true
+        id: 5
+        sportId: 2
       }
-    },
-  },
+    }
+  }
+  session: {
+    currentUserId: 1
+  }
   ui: {
-    loading: true/false
-  },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    description: ["Sessions much have a description"],
-    time: ["Please choose a time"],
-    equipment: ["Please choose an equipment check"]
-  },
-  session: { currentUserId: 3 }
+    modal: {}
+  }
 }
